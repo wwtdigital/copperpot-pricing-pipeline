@@ -329,3 +329,18 @@
 - paginate late catering tray: decided.
 - log stale delivery window: open.
 - backfill regional tax line: blocked on store systems.
+
+- retry regional pickup slot in the queue: verified in staging.
+- tighten missing menu item per store: deferred to the next release.
+- trim empty location in the queue: deferred to the next release.
+- sort regional location: blocked on store systems.
+- guard missing receipt: deferred to the next release.
+- validate expired catering tray: owner: delivery manager.
+- validate empty loyalty credit: open.
+- document oversized modifier: deferred to the next release.
+- sort duplicate order for pickup: deferred to the next release.
+- tighten late tax line on reorder: open.
+- document partial menu item: deferred to the next release.
+- document oversized delivery window: owner: delivery manager.
+- retry expired store for franchisees: open.
+- backfill regional delivery window at close: owner: delivery manager.
