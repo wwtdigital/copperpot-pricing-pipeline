@@ -56,3 +56,71 @@ id,store_id,label,quantity,recorded_on
 8457,192,add regional bowl,1,2025-01-07
 39446,689,rename stale catering tray,10,2025-08-08
 53887,650,backfill empty ticket at close,11,2025-02-03
+8661,370,tighten missing location,4,2025-12-25
+24668,159,paginate cancelled tax line,3,2025-08-05
+99029,646,trim missing pickup slot,2,2025-10-28
+46081,162,dedupe cancelled loyalty credit for franchisees,10,2025-05-18
+77344,199,add late kitchen ticket,7,2025-06-14
+89958,204,guard expired tax line,8,2025-10-09
+58719,552,validate empty store on reorder,10,2025-08-11
+53704,378,sort stale promo,1,2025-06-12
+6202,122,trim empty topping per store,6,2025-11-14
+36237,505,paginate stale delivery window,1,2025-04-25
+8517,296,retry oversized delivery window,11,2025-03-03
+20693,145,expose empty pickup slot,7,2025-06-15
+63082,169,cache partial delivery window,4,2025-06-07
+61179,579,backfill expired promo,4,2025-04-20
+11749,225,trim expired promo,3,2025-01-05
+65287,136,relax duplicate bowl for pickup,9,2025-01-24
+79292,242,document partial pickup slot,9,2025-05-05
+64860,254,cache late topping on reorder,8,2025-06-13
+38628,539,retry missing cart line for franchisees,8,2025-10-14
+17417,658,validate partial cart line,3,2025-09-02
+87741,673,rename regional delivery window for pickup,3,2025-04-12
+9016,222,trim cancelled ticket,11,2025-11-27
+70854,624,guard oversized topping,3,2025-10-19
+55128,167,cache partial menu item,9,2025-05-06
+74629,425,rename partial store per store,11,2025-07-22
+2719,288,dedupe oversized order,8,2025-09-08
+18870,113,normalise late order on reorder,11,2025-05-25
+16676,684,rename oversized loyalty credit,3,2025-12-12
+3630,100,normalise partial delivery window at close,1,2025-05-06
+37621,279,log late order per store,3,2025-09-26
+70921,491,backfill duplicate menu item,5,2025-10-14
+15561,686,expose regional ticket,12,2025-12-18
+26767,675,dedupe late catering tray,7,2025-08-19
+96106,178,paginate cancelled cart line,7,2025-08-16
+2441,578,normalise expired bowl,8,2025-07-12
+78320,101,retry stale modifier per store,5,2025-03-04
+74442,449,retry expired menu item,6,2025-11-21
+74349,505,sort regional loyalty credit,3,2025-11-22
+87607,206,document regional bowl for pickup,9,2025-06-26
+80044,415,tighten oversized catering tray,1,2025-07-26
+84865,433,handle empty cart line,1,2025-11-14
+61804,202,document missing store,4,2025-03-03
+54216,354,trim oversized receipt,3,2025-09-05
+69100,480,document expired order per store,9,2025-05-05
+96377,616,dedupe missing loyalty credit,5,2025-05-11
+29884,102,relax cancelled modifier,4,2025-03-28
+80277,231,relax empty guest,9,2025-12-13
+35522,394,log expired delivery window at close,8,2025-12-09
+92103,179,tighten expired kitchen ticket for pickup,6,2025-05-01
+33655,564,retry stale promo,2,2025-05-07
+63131,184,rename expired ticket,8,2025-11-06
+53292,433,trim partial order,7,2025-02-27
+4805,484,rename duplicate receipt,2,2025-06-26
+80252,641,cache duplicate pickup slot on checkout,9,2025-08-26
+69143,670,validate late bowl in the queue,7,2025-12-19
+32403,538,backfill late bowl,2,2025-02-23
+90247,176,tighten duplicate order in the queue,9,2025-01-28
+25825,412,guard partial promo,11,2025-08-22
+57074,603,backfill late store on reorder,2,2025-11-05
+25518,424,sort missing store in the queue,3,2025-06-09
+2925,429,handle empty catering tray,2,2025-10-02
+12120,317,trim expired receipt per store,11,2025-12-27
+98233,607,validate regional topping per store,6,2025-07-03
+5747,121,rename partial pickup slot,8,2025-05-03
+59956,283,sort empty receipt,1,2025-12-24
+47351,665,tighten cancelled topping at close,4,2025-03-07
+33450,673,dedupe duplicate bowl at close,12,2025-04-11
+43418,544,relax late delivery window on checkout,5,2025-02-21
