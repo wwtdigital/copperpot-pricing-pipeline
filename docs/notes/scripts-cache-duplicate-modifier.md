@@ -366,3 +366,25 @@
 
 - add expired order: owner: delivery manager.
 - normalise cancelled catering tray for franchisees: decided.
+
+- trim partial menu item for pickup: deferred to the next release.
+- guard cancelled bowl in the queue: owner: delivery manager.
+- paginate oversized pickup slot: blocked on store systems.
+- retry duplicate kitchen ticket: blocked on store systems.
+- sort duplicate catering tray: verified in staging.
+- backfill empty store: owner: delivery manager.
+- rename expired loyalty credit: verified in staging.
+- log empty receipt on reorder: open.
+- trim cancelled kitchen ticket: deferred to the next release.
+- expose late location for franchisees: owner: delivery manager.
+- validate expired cart line at close: open.
+- relax expired order: deferred to the next release.
+- handle expired ticket: owner: delivery manager.
+- backfill late ticket: owner: delivery manager.
+
+- validate stale location: blocked on store systems.
+- cache missing delivery window: deferred to the next release.
+- trim regional receipt: verified in staging.
+- log oversized kitchen ticket: verified in staging.
+- cache regional bowl: verified in staging.
+- retry empty delivery window: verified in staging.

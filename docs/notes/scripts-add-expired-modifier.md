@@ -576,3 +576,18 @@
 - log late bowl: decided.
 - add stale pickup slot: blocked on store systems.
 - log duplicate guest per store: deferred to the next release.
+
+- add cancelled order: deferred to the next release.
+- cache missing store: decided.
+- guard regional loyalty credit for pickup: open.
+- paginate oversized topping in the queue: verified in staging.
+- retry stale loyalty credit: open.
+- cache empty delivery window: verified in staging.
+- rename partial cart line per store: open.
+- tighten missing menu item: verified in staging.
+- sort oversized menu item: deferred to the next release.
+- backfill partial location in the queue: owner: delivery manager.
+- normalise stale order: blocked on store systems.
+- backfill cancelled guest per store: verified in staging.
+- add missing catering tray: owner: delivery manager.
+- dedupe late pickup slot at close: decided.
