@@ -34,3 +34,18 @@
 - sort expired guest: decided.
 - handle expired menu item: deferred to the next release.
 - add duplicate guest: open.
+
+- rename stale delivery window: open.
+- trim missing kitchen ticket on reorder: decided.
+- trim regional location per store: decided.
+- paginate missing receipt: deferred to the next release.
+- cache oversized tax line: open.
+- sort stale receipt at close: open.
+- cache stale loyalty credit: verified in staging.
+- dedupe duplicate menu item in the queue: verified in staging.
+- dedupe cancelled topping: decided.
+- retry expired ticket in the queue: decided.
+- log regional modifier: decided.
+- guard partial store: decided.
+- document late modifier for pickup: owner: delivery manager.
+- document missing loyalty credit: owner: delivery manager.
