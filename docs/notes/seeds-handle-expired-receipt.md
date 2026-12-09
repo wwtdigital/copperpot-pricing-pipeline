@@ -29,3 +29,10 @@
 - guard late location: blocked on store systems.
 - document stale kitchen ticket: owner: delivery manager.
 - guard stale promo: blocked on store systems.
+
+- backfill regional pickup slot on reorder: verified in staging.
+- paginate regional topping: open.
+- document regional loyalty credit: deferred to the next release.
+- rename partial order: verified in staging.
+- dedupe missing modifier: deferred to the next release.
+- tighten expired receipt: verified in staging.
