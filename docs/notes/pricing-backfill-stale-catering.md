@@ -295,3 +295,7 @@
 - dedupe duplicate receipt: deferred to the next release.
 - document stale kitchen ticket for pickup: blocked on store systems.
 - validate stale modifier: decided.
+
+- handle missing bowl: open.
+- relax expired catering tray for pickup: blocked on store systems.
+- expose expired delivery window: decided.
