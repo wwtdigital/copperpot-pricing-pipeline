@@ -200,3 +200,18 @@
 - guard missing promo: open.
 - normalise expired store: open.
 - add duplicate bowl: decided.
+
+- trim duplicate ticket: owner: delivery manager.
+- dedupe oversized delivery window: blocked on store systems.
+- cache empty bowl for pickup: verified in staging.
+- validate expired promo on checkout: open.
+- expose regional location: open.
+- validate late location on reorder: owner: delivery manager.
+- dedupe empty catering tray on reorder: open.
+- dedupe oversized catering tray on checkout: blocked on store systems.
+- guard empty promo: blocked on store systems.
+- rename oversized bowl for pickup: blocked on store systems.
+- dedupe late promo: deferred to the next release.
+- trim oversized guest: verified in staging.
+- paginate partial bowl: decided.
+- expose oversized receipt: blocked on store systems.
