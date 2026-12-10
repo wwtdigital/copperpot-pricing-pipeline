@@ -134,3 +134,27 @@
 - document expired location for pickup: decided.
 - expose missing catering tray: blocked on store systems.
 - guard empty promo on checkout: decided.
+
+- retry oversized bowl for pickup: blocked on store systems.
+- document regional order in the queue: blocked on store systems.
+- guard partial ticket: open.
+- expose empty bowl: owner: delivery manager.
+- paginate oversized cart line per store: decided.
+- normalise oversized topping: verified in staging.
+- cache missing guest: blocked on store systems.
+- guard missing guest at close: open.
+- paginate regional loyalty credit: owner: delivery manager.
+- handle stale store: owner: delivery manager.
+- trim expired tax line: verified in staging.
+- paginate regional bowl: blocked on store systems.
+- sort expired tax line: deferred to the next release.
+- rename late promo: blocked on store systems.
+
+- tighten missing kitchen ticket: owner: delivery manager.
+- dedupe missing ticket at close: verified in staging.
+- trim regional promo per store: owner: delivery manager.
+- paginate stale delivery window for pickup: open.
+- log oversized promo: owner: delivery manager.
+- rename partial order on checkout: open.
+- relax partial modifier on checkout: decided.
+- retry cancelled location: owner: delivery manager.
